@@ -17,6 +17,7 @@
       --border: #e4dfd7;
       --accent: #3d4b5c;
       --accent-soft: #eef1f4;
+      --warm-soft: #f9f7f3;
     }
 
     * {
@@ -42,25 +43,46 @@
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      box-shadow: 0 10px 30px rgba(24, 28, 34, 0.05);
+      border-radius: 14px;
+      box-shadow: 0 12px 34px rgba(24, 28, 34, 0.06);
       overflow: hidden;
     }
 
     .header {
       text-align: center;
-      padding: 3.25rem 2rem 2.5rem;
+      padding: 3rem 2rem 2.5rem;
       border-bottom: 1px solid var(--border);
       background: linear-gradient(180deg, #faf9f7 0%, #ffffff 100%);
     }
 
     .eyebrow {
-      font-size: 0.78rem;
-      letter-spacing: 0.16em;
+      font-size: 0.76rem;
+      letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--muted);
-      margin-bottom: 1rem;
+      margin-bottom: 1.5rem;
       font-weight: 500;
+    }
+
+    .portrait-wrap {
+      width: 176px;
+      height: 176px;
+      margin: 0 auto 1.6rem;
+      border-radius: 50%;
+      padding: 5px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      box-shadow: 0 8px 24px rgba(24, 28, 34, 0.09);
+    }
+
+    .portrait {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
+      background-color: #111;
     }
 
     h1 {
@@ -86,7 +108,7 @@
     .residence {
       display: inline-block;
       margin-top: 1.15rem;
-      padding: 0.35rem 0.9rem;
+      padding: 0.35rem 0.95rem;
       background: var(--accent-soft);
       color: var(--accent);
       border-radius: 999px;
@@ -105,7 +127,7 @@
 
     .section-title {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 1.55rem;
+      font-size: 1.6rem;
       font-weight: 600;
       color: var(--text);
       margin-bottom: 1.25rem;
@@ -114,7 +136,7 @@
 
     .timeline {
       display: grid;
-      gap: 1.25rem;
+      gap: 1.15rem;
     }
 
     .event-box {
@@ -125,7 +147,7 @@
     }
 
     .event-label {
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       text-transform: uppercase;
       letter-spacing: 0.12em;
       color: var(--accent);
@@ -134,7 +156,7 @@
     }
 
     .event-time {
-      font-size: 1.12rem;
+      font-size: 1.1rem;
       font-weight: 600;
       color: var(--text);
       margin-bottom: 0.4rem;
@@ -163,7 +185,23 @@
     .location-address {
       color: var(--muted);
       font-size: 0.95rem;
-      margin-bottom: 1.1rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .tribute-section {
+      background: var(--warm-soft);
+    }
+
+    .tribute-text {
+      max-width: 580px;
+      margin: 0 auto 1.5rem;
+      text-align: center;
+      color: var(--text);
+      font-size: 0.98rem;
+    }
+
+    .tribute-text p + p {
+      margin-top: 0.95rem;
     }
 
     .actions {
@@ -216,7 +254,11 @@
 
     @media (max-width: 560px) {
       .header {
-        padding: 2.5rem 1.35rem 2rem;
+        padding: 2.35rem 1.35rem 2rem;
+      }
+      .portrait-wrap {
+        width: 148px;
+        height: 148px;
       }
       .section {
         padding: 1.75rem 1.35rem;
@@ -229,6 +271,13 @@
     <article class="card">
       <header class="header">
         <p class="eyebrow">Avis de décès</p>
+        <div class="portrait-wrap">
+          <img
+            src="gilles-chartier.jpg"
+            alt="Portrait de Monsieur Gilles Chartier"
+            class="portrait"
+          />
+        </div>
         <h1>Monsieur Gilles Chartier</h1>
         <p class="dates">
           Né le <strong>27 février 1964</strong><br />
@@ -244,7 +293,7 @@
             <div class="event-label">Temps de recueillement</div>
             <div class="event-time">Mercredi 30 décembre 2026, de 10h00 à 11h30</div>
             <p class="event-desc">
-              Un temps de recueillement est prévu pour ceux qui le souhaitent à partir de 10h00 jusqu'à 11h30 au salon funéraire attenant.
+              Un temps de recueillement est prévu pour ceux qui le souhaitent à partir de 10h jusqu'à 11h30 au salon funéraire attenant.
             </p>
           </div>
 
@@ -273,6 +322,36 @@
               Ajouter au calendrier
             </button>
           </div>
+        </div>
+      </section>
+
+      <section class="section tribute-section">
+        <h2 class="section-title">Plutôt que des fleurs ?</h2>
+        <div class="tribute-text">
+          <p>
+            En hommage à son combat contre le Glioblastome, celles et ceux qui le souhaitent peuvent effectuer un don au profit des <strong>Étoiles dans la mer</strong> et/ou de l'<strong>Institut du Cerveau</strong> qui œuvrent au quotidien pour lutter contre cette maladie et soutenir la recherche.
+          </p>
+          <p>
+            Chaque don, quel qu'en soit le montant, sera une façon de faire vivre son souvenir et de contribuer à faire avancer cette cause qui nous tient particulièrement à cœur.
+          </p>
+        </div>
+        <div class="actions">
+          <a
+            class="btn btn-primary"
+            href="https://desetoilesdanslamer-vaincreleglioblastome.fr/faire-un-don"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Faire un don — Des Étoiles dans la mer
+          </a>
+          <a
+            class="btn btn-secondary"
+            href="https://don.institutducerveau.org/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Faire un don — Institut du Cerveau
+          </a>
         </div>
       </section>
     </article>
