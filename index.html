@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avis de décès — Monsieur Gilles Chartier</title>
+  <meta name="description" content="Avis de décès et informations de cérémonie pour Monsieur Gilles Chartier (1964–2026)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --surface: #ffffff;
+      --text: #222426;
+      --muted: #5c6168;
+      --border: #e4dfd7;
+      --accent: #3d4b5c;
+      --accent-soft: #eef1f4;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(24, 28, 34, 0.05);
+      overflow: hidden;
+    }
+
+    .header {
+      text-align: center;
+      padding: 3.25rem 2rem 2.5rem;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, #faf9f7 0%, #ffffff 100%);
+    }
+
+    .eyebrow {
+      font-size: 0.78rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 1rem;
+      font-weight: 500;
+    }
+
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2.2rem, 5vw, 3.1rem);
+      font-weight: 500;
+      color: var(--text);
+      line-height: 1.15;
+      margin-bottom: 0.85rem;
+    }
+
+    .dates {
+      font-size: 1.02rem;
+      color: var(--muted);
+      font-weight: 400;
+    }
+
+    .dates strong {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .residence {
+      display: inline-block;
+      margin-top: 1.15rem;
+      padding: 0.35rem 0.9rem;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+
+    .section {
+      padding: 2.25rem 2.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section:last-child {
+      border-bottom: none;
+    }
+
+    .section-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.55rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 1.25rem;
+      text-align: center;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    .event-box {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.35rem 1.5rem;
+      background: #fcfcfb;
+    }
+
+    .event-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+    }
+
+    .event-time {
+      font-size: 1.12rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.4rem;
+    }
+
+    .event-desc {
+      font-size: 0.96rem;
+      color: var(--muted);
+    }
+
+    .location-card {
+      text-align: center;
+      padding: 1.5rem;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      margin-top: 1.25rem;
+    }
+
+    .location-name {
+      font-weight: 600;
+      font-size: 1.05rem;
+      color: var(--text);
+      margin-bottom: 0.25rem;
+    }
+
+    .location-address {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      justify-content: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.65rem 1.15rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: #2f3b49;
+    }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .btn-secondary:hover {
+      background: #f3f1ed;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 1.75rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 560px) {
+      .header {
+        padding: 2.5rem 1.35rem 2rem;
+      }
+      .section {
+        padding: 1.75rem 1.35rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <article class="card">
+      <header class="header">
+        <p class="eyebrow">Avis de décès</p>
+        <h1>Monsieur Gilles Chartier</h1>
+        <p class="dates">
+          Né le <strong>27 février 1964</strong><br />
+          Décédé le <strong>jeudi 17 décembre 2026</strong> à l'âge de 62 ans
+        </p>
+        <span class="residence">Domicilié à Viroflay</span>
+      </header>
+
+      <section class="section">
+        <h2 class="section-title">Obsèques</h2>
+        <div class="timeline">
+          <div class="event-box">
+            <div class="event-label">Temps de recueillement</div>
+            <div class="event-time">Mercredi 30 décembre 2026, de 10h00 à 11h30</div>
+            <p class="event-desc">
+              Un temps de recueillement est prévu pour ceux qui le souhaitent à partir de 10h00 jusqu'à 11h30 au salon funéraire attenant.
+            </p>
+          </div>
+
+          <div class="event-box">
+            <div class="event-label">Cérémonie civile</div>
+            <div class="event-time">Mercredi 30 décembre 2026 à 12h00</div>
+            <p class="event-desc">
+              Une cérémonie civile sera célébrée en son hommage.
+            </p>
+          </div>
+        </div>
+
+        <div class="location-card">
+          <div class="location-name">Crématorium du parc de Clamart</div>
+          <div class="location-address">104 Rue de la Porte de Trivaux — 92140 Clamart</div>
+          <div class="actions">
+            <a
+              class="btn btn-primary"
+              href="https://www.google.com/maps/search/?api=1&query=Cr%C3%A9matorium+du+parc+de+Clamart+104+Rue+de+la+Porte+de+Trivaux+92140+Clamart"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Itinéraire (Google Maps)
+            </a>
+            <button type="button" class="btn btn-secondary" onclick="downloadICS()">
+              Ajouter au calendrier
+            </button>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <footer class="footer">
+      En mémoire de Gilles Chartier (1964 – 2026)
+    </footer>
+  </main>
+
+  <script>
+    function downloadICS() {
+      const ics = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//Hommage Gilles Chartier//FR',
+        'BEGIN:VEVENT',
+        'UID:gilles-chartier-20261230@hommage',
+        'DTSTAMP:20261218T120000Z',
+        'DTSTART;TZID=Europe/Paris:20261230T100000',
+        'DTEND;TZID=Europe/Paris:20261230T130000',
+        'SUMMARY:Obsèques de Monsieur Gilles Chartier',
+        'DESCRIPTION:Temps de recueillement de 10h00 à 11h30 au salon funéraire attenant, suivi de la cérémonie civile à 12h00.',
+        'LOCATION:Crématorium du parc de Clamart, 104 Rue de la Porte de Trivaux, 92140 Clamart',
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ].join('\r\n');
+
+      const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'obseques-gilles-chartier.ics';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+  </script>
+</body>
+</html>
